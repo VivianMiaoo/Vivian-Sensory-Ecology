@@ -1,1 +1,103 @@
-[{"id":1,"breed":"Shiba Inu","size":"Small","lifespan":"12-15 years","temperament":["Alert","Confident","Independent"],"good_with_kids":false,"exercise_needs":"High"},{"id":2,"breed":"Golden Retriever","size":"Large","lifespan":"10-12 years","temperament":["Friendly","Intelligent","Loyal"],"good_with_kids":true,"exercise_needs":"High"},{"breed":"Corgi","size":"Small","lifespan":"12-14 years","temperament":["Playful","Affectionate"],"good_with_kids":true,"exercise_needs":"Medium","id":3}]
+[
+  {
+    "id": 1,
+    "breed": "Shiba Inu",
+    "size": "Small",
+    "lifespan": "12-15 years",
+    "temperament": [
+      "Alert",
+      "Confident",
+      "Independent"
+    ],
+    "good_with_kids": false,
+    "exercise_needs": "High"
+  },
+  {
+    "id": 2,
+    "breed": "Golden Retriever",
+    "size": "Large",
+    "lifespan": "10-12 years",
+    "temperament": [
+      "Friendly",
+      "Intelligent",
+      "Loyal"
+    ],
+    "good_with_kids": true,
+    "exercise_needs": "High"
+  },
+  {
+    "id": 3,
+    "breed": "Corgi",
+    "size": "Small",
+    "lifespan": "12-14 years",
+    "temperament": [
+      "Playful",
+      "Affectionate"
+    ],
+    "good_with_kids": true,
+    "exercise_needs": "Medium"
+  }
+  {
+    "id": 4,
+    "breed": "Border Collie",
+    "size": "Medium",
+    "lifespan": "12-15 years",
+    "temperament": ["Energetic", "Smart", "Hardworking"],
+    "good_with_kids": true,
+    "exercise_needs": "Very High"
+  },
+  {
+    "id": 5,
+    "breed": "French Bulldog",
+    "size": "Small",
+    "lifespan": "10-12 years",
+    "temperament": ["Charming", "Adaptable", "Easygoing"],
+    "good_with_kids": true,
+    "exercise_needs": "Low"
+  },
+  {
+    "id": 6,
+    "breed": "German Shepherd",
+    "size": "Large",
+    "lifespan": "9-13 years",
+    "temperament": ["Confident", "Courageous", "Obedient"],
+    "good_with_kids": true,
+    "exercise_needs": "High"
+  },
+  {
+    "id": 7,
+    "breed": "Poodle",
+    "size": "Medium",
+    "lifespan": "12-15 years",
+    "temperament": ["Active", "Alert", "Trainable"],
+    "good_with_kids": true,
+    "exercise_needs": "Medium"
+  },
+  {
+    "id": 8,
+    "breed": "Chihuahua",
+    "size": "Tiny",
+    "lifespan": "14-16 years",
+    "temperament": ["Bold", "Lively", "Devoted"],
+    "good_with_kids": false,
+    "exercise_needs": "Low"
+  },
+  {
+    "id": 9,
+    "breed": "Husky",
+    "size": "Large",
+    "lifespan": "12-14 years",
+    "temperament": ["Friendly", "Mischievous", "Outgoing"],
+    "good_with_kids": true,
+    "exercise_needs": "Very High"
+  },
+  {
+    "id": 10,
+    "breed": "Beagle",
+    "size": "Medium",
+    "lifespan": "12-15 years",
+    "temperament": ["Curious", "Merry", "Gentle"],
+    "good_with_kids": true,
+    "exercise_needs": "High"
+  }
+]
